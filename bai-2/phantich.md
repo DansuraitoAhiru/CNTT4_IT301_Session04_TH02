@@ -6,7 +6,7 @@
 | 1 | Tiền gửi (str), lãi suất (str) | in thông tin đã vừa nhập | Tiền hoặc lãi suất sai: Lỗi: <thông báo> |
 | 2 | Số tháng (int) | in Sau n tháng: <số dư> | Chưa nhập thông tin: Chưa nhập tiền gửi và lãi suất; nhập sai: Lỗi: <thông báo> |
 | 3 | Số tiền mục tiêu (int) | in Cần <k> tháng để đạt <tiền>. | Đã đạt mục tiêu: 0 tháng; lãi tháng bằng 0: `Số dư không tăng, không bao giờ đạt mục tiêu`; quá 600 tháng: `Cần hơn 600 tháng để đạt mục tiêu` |
-| 4 | Số năm (int) | In số dư cuối mỗi năm | Chưa nhập thông tin hoặc nhập sai: `Lỗi: <thông báo>` theo quy định |
+| 4 | Số năm (int) | In ds số dư cuối mỗi năm | Chưa nhập thông tin hoặc nhập sai: `Lỗi: <thông báo>` theo quy định |
 | 5 | Lựa chọn menu (st`) | In lời chào tạm biệt và kết thúc chương trình | Lựa chọn menu sai: `Lỗi: <thông báo>` |
 
 
