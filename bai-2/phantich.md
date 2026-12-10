@@ -26,7 +26,7 @@ Sau mỗi chức năng, quay lại menu cho đến khi người dùng chọn tho
 | Hàm | Trường hợp cơ sở | Bước đệ quy | Vì sao dừng |
 |---|---|---|---|
 | `balance_after` | Khi số tháng còn lại bằng 0, trả về số dư hiện tại | Tính lãi tháng hiện tại, cộng vào số dư rồi gọi lại hàm với số tháng giảm 1 | Số tháng giảm 1 sau mỗi lần gọi, cuối cùng bằng 0 |
-| `months_to_reach` | Nếu số dư hiện tại đã đạt mục tiêu thì trả về 0 tháng. Nếu lãi tháng bằng 0 thì kết luận không thể đạt mục tiêu. Nếu đã dùng hết 600 tháng mà chưa đạt thì kết luận cần hơn 600 tháng | Tính lãi tháng, cộng vào số dư rồi gọi lại hàm với số tháng còn lại giảm 1 | Mỗi lần gọi đều giảm số tháng còn lại, nếu không có lãi thì dừng ngay, không gọi tiếp vô hạn |
+| `months_to_reach` | Nếu số dư hiện tại đã đạt mục tiêu thì trả về số tháng | Tính lãi tháng, cộng vào số dư rồi gọi lại hàm với số tháng còn lại giảm 1 | Mỗi lần gọi đều giảm số tháng còn lại, nếu không có lãi thì dừng ngay, không gọi tiếp vô hạn |
 | `yearly_table` | Khi số năm còn lại bằng 0 thì kết thúc | Tính số dư sau 12 tháng, in số dư cuối năm đó rồi gọi lại hàm với số năm giảm 1 | Số năm còn lại giảm 1 sau mỗi lần gọi, cuối cùng bằng 0.|
 
 
